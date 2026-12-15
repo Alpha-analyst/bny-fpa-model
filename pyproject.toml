@@ -8,6 +8,7 @@ dependencies = ["openpyxl", "formulas", "reportlab", "markdown"]
 [tool.pytest.ini_options]
 pythonpath = ["scripts"]
 testpaths = ["tests"]
+markers = ["e2e: browser tests against the static web app (need local Chrome)"]
 
 [tool.coverage.run]
 source = ["scripts"]

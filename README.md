@@ -4,6 +4,31 @@ This is a driver-based revenue and expense model for BNY (The Bank of New York M
 
 > Portfolio exercise. Not investment advice, and not affiliated with BNY, State Street or Northern Trust.
 
+## Interactive web app
+
+**Live:** https://alpha-analyst.github.io/bny-fpa-model/ *(goes live once GitHub Pages is enabled for this repo)*
+
+![Web app: model and drivers](docs/web-app.png)
+
+This is a browser version of the workbook. You can switch between Base, Bull and Bear, switch the Asset Servicing AUC/A basis, and edit any of the 18 drivers. Revenue, expenses, EPS, the guidance comparison and the peer fee-rate rows recalculate as you type. The app has five pages:
+
+- **Overview:** headline results, side-by-side scenarios and a guidance check.
+- **Model & drivers:** driver inputs, with the full P&L, revenue build and expense build. Each statement downloads as CSV.
+- **Peer fee rates.**
+- **The 30 tie-out checks.**
+- **About & method:** includes the sources.
+
+The engine, `web/js/model.js`, re-implements the workbook's formulas. `scripts/export_web_data.py` exports the history, drivers and layout to `web/data/model.json`. It also recalculates the workbook with the `formulas` engine for every scenario and basis, and writes `tests/fixtures/golden.json`. A Node test then requires every line, all 30 checks and every peer rate in all 6 cases to match those values to a relative tolerance of 1e-9. The app is plain HTML, CSS and JavaScript with no dependencies or build step. It works on phones and supports dark mode.
+
+```bash
+.venv/bin/python scripts/export_web_data.py     # rebuilds web/data/model.json and the golden fixture
+python3 -m http.server -d web 8000              # then open http://localhost:8000
+node --test tests/js/model.test.mjs             # JS engine vs workbook, 6 scenario/basis cases
+.venv/bin/pip install playwright && .venv/bin/python -m pytest -m e2e   # 17 browser tests (uses local Chrome)
+```
+
+`.github/workflows/pages.yml` publishes `web/` to GitHub Pages on every push to `main`. It needs a one-time setting: Settings → Pages → Source: GitHub Actions.
+
 ## Deliverables
 
 | File | What it is |
@@ -13,6 +38,7 @@ This is a driver-based revenue and expense model for BNY (The Bank of New York M
 | `scripts/build_model.py` | Generates the workbook (openpyxl) from `model_data.py` and `model_layout.py`. |
 | `scripts/verify_model.py` | Recalculates every formula with the `formulas` engine and checks for errors and failed tie-outs. |
 | `docs/revenue-driver-tree.svg` (`.html` interactive) | Revenue driver tree (Archify) |
+| `web/` | Interactive web app (see above). |
 | `tests/test_model.py` | 28 pytest tests: source-data integrity, formula plumbing, recalculated outputs and scenario ordering. |
 
 ## Workbook map
@@ -62,7 +88,7 @@ python -m venv .venv && .venv/bin/pip install openpyxl formulas reportlab markdo
 .venv/bin/python scripts/build_model.py                    # writes model/bny_fpa_model.xlsx
 .venv/bin/python scripts/verify_model.py                   # formulas: 993  errors: 0  Checks: ALL PASS
 .venv/bin/python scripts/verify_model.py model/bny_fpa_model.xlsx 3   # Bear scenario
-.venv/bin/python -m pytest --cov                           # 28 passed, 99% coverage
+.venv/bin/python -m pytest --cov                           # 50 passed (17 browser tests need Chrome + playwright), 99% coverage
 .venv/bin/python scripts/md_to_pdf.py memo/memo.md memo/memo.pdf
 ```
 

@@ -1,0 +1,1707 @@
+{
+ "quarters": [
+  "3Q25",
+  "4Q25",
+  "1Q26",
+  "2Q26",
+  "3Q26",
+  "4Q26E",
+  "1Q27E",
+  "2Q27E",
+  "3Q27E",
+  "4Q27E"
+ ],
+ "hist": {
+  "total_rev_rep": {
+   "label": "Total revenue (reported)",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    5081,
+    5179,
+    5409,
+    5698,
+    5676
+   ]
+  },
+  "fee_total_rep": {
+   "label": "Total fee revenue (reported)",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    3637,
+    3698,
+    3768,
+    4036,
+    4078
+   ]
+  },
+  "total_exp_rep": {
+   "label": "Total noninterest expense (reported)",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    3236,
+    3360,
+    3400,
+    3439,
+    3489
+   ]
+  },
+  "pretax": {
+   "label": "Income before income taxes",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    1852,
+    1845,
+    2016,
+    2267,
+    2186
+   ]
+  },
+  "tax": {
+   "label": "Provision for income taxes",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    395,
+    376,
+    386,
+    475,
+    499
+   ]
+  },
+  "ni_rep": {
+   "label": "Net income (reported)",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    1457,
+    1469,
+    1630,
+    1792,
+    1687
+   ]
+  },
+  "nci": {
+   "label": "Net (income) loss attributable to NCI",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    -12,
+    -8,
+    2,
+    -31,
+    3
+   ]
+  },
+  "pref": {
+   "label": "Preferred stock dividends",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    -106,
+    -34,
+    -70,
+    -65,
+    -82
+   ]
+  },
+  "ni_common_rep": {
+   "label": "Net income applicable to common (reported)",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    1339,
+    1427,
+    1562,
+    1696,
+    1608
+   ]
+  },
+  "eps_rep": {
+   "label": "Diluted EPS (reported)",
+   "unit": "$",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    1.88,
+    2.02,
+    2.24,
+    2.45,
+    2.34
+   ]
+  },
+  "dil_shares": {
+   "label": "Average diluted common shares",
+   "unit": "000s",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    712854,
+    705140,
+    698164,
+    692223,
+    686913
+   ]
+  },
+  "as_fee": {
+   "label": "Asset Servicing fees",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    1129,
+    1146,
+    1170,
+    1209,
+    1264
+   ]
+  },
+  "is_fee": {
+   "label": "Issuer Services fees",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    313,
+    331,
+    278,
+    463,
+    449
+   ]
+  },
+  "ss_fx": {
+   "label": "Securities Services FX revenue",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    143,
+    142,
+    196,
+    203,
+    171
+   ]
+  },
+  "ss_other": {
+   "label": "Securities Services other fees",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    73,
+    68,
+    74,
+    77,
+    78
+   ]
+  },
+  "ws_fee": {
+   "label": "Pershing / Wealth Solutions fees",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    520,
+    518,
+    544,
+    551,
+    554
+   ]
+  },
+  "pt_fee": {
+   "label": "Payments & Trade fees",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    214,
+    212,
+    220,
+    224,
+    232
+   ]
+  },
+  "cc_fee": {
+   "label": "Clearance & Collateral Mgmt fees",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    398,
+    417,
+    430,
+    453,
+    464
+   ]
+  },
+  "mws_fx": {
+   "label": "Market & Wealth Services FX revenue",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    31,
+    28,
+    36,
+    34,
+    31
+   ]
+  },
+  "mws_other": {
+   "label": "Market & Wealth Services other fees",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    70,
+    65,
+    70,
+    71,
+    72
+   ]
+  },
+  "im_fee": {
+   "label": "Investment management fees",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    776,
+    793,
+    785,
+    793,
+    802
+   ]
+  },
+  "perf_fee": {
+   "label": "Performance fees",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    6,
+    14,
+    1,
+    3,
+    2
+   ]
+  },
+  "dist_fee": {
+   "label": "Distribution & servicing fees",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    69,
+    69,
+    70,
+    71,
+    70
+   ]
+  },
+  "iwm_other": {
+   "label": "IWM other fees",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    -78,
+    -84,
+    -83,
+    -87,
+    -84
+   ]
+  },
+  "other_seg_fee": {
+   "label": "Other segment fees",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    -27,
+    -21,
+    -23,
+    -29,
+    -27
+   ]
+  },
+  "inv_other": {
+   "label": "Investment and other revenue",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    208,
+    135,
+    271,
+    216,
+    175
+   ]
+  },
+  "nii": {
+   "label": "Net interest income",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    1236,
+    1346,
+    1370,
+    1446,
+    1423
+   ]
+  },
+  "auca_consol": {
+   "label": "AUC/A, consolidated (period-end)",
+   "unit": "$tn",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    57.8,
+    59.3,
+    59.4,
+    62.6,
+    63.4
+   ]
+  },
+  "auca_seg": {
+   "label": "AUC/A, Securities Services segment",
+   "unit": "$tn",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    41.5,
+    42.7,
+    42.7,
+    45.3,
+    45.9
+   ]
+  },
+  "debt_serv": {
+   "label": "Total debt serviced (period-end)",
+   "unit": "$tn",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    14.5,
+    14.8,
+    15.0,
+    15.2,
+    15.4
+   ]
+  },
+  "clear_accts": {
+   "label": "Active clearing accounts (Pershing)",
+   "unit": "000s",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    8387,
+    8487,
+    8601,
+    8730,
+    8832
+   ]
+  },
+  "pay_vol": {
+   "label": "Average daily USD payment volumes",
+   "unit": "#",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    246286,
+    258080,
+    257960,
+    260275,
+    257345
+   ]
+  },
+  "collat": {
+   "label": "Average collateral balances",
+   "unit": "$bn",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    7275,
+    7453,
+    7783,
+    8199,
+    8263
+   ]
+  },
+  "aum": {
+   "label": "Assets under management (period-end)",
+   "unit": "$bn",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    2142,
+    2178,
+    2126,
+    2226,
+    2187
+   ]
+  },
+  "aiea": {
+   "label": "Average interest-earning assets",
+   "unit": "$m",
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "values": [
+    374493,
+    387289,
+    396310,
+    397635,
+    396504
+   ]
+  },
+  "nim": {
+   "label": "Net interest margin (reported)",
+   "unit": "%",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    0.0131,
+    0.0138,
+    0.0138,
+    0.0145,
+    0.0143
+   ]
+  },
+  "fte": {
+   "label": "Full-time employees (period-end)",
+   "unit": "#",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    49200,
+    48100,
+    47200,
+    46500,
+    46600
+   ]
+  },
+  "staff": {
+   "label": "Staff",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    1745,
+    1812,
+    1888,
+    1785,
+    1805
+   ]
+  },
+  "software": {
+   "label": "Software and equipment",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    542,
+    565,
+    556,
+    569,
+    593
+   ]
+  },
+  "prof": {
+   "label": "Professional, legal and other purchased services",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    404,
+    429,
+    388,
+    441,
+    474
+   ]
+  },
+  "subcust": {
+   "label": "Sub-custodian and clearing",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    141,
+    139,
+    151,
+    162,
+    168
+   ]
+  },
+  "occupancy": {
+   "label": "Net occupancy",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    140,
+    143,
+    123,
+    143,
+    141
+   ]
+  },
+  "dist_exp": {
+   "label": "Distribution and servicing (expense)",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    68,
+    73,
+    73,
+    76,
+    78
+   ]
+  },
+  "bizdev": {
+   "label": "Business development",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    45,
+    71,
+    50,
+    68,
+    58
+   ]
+  },
+  "bank_assess": {
+   "label": "Bank assessment charges",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    6,
+    -22,
+    24,
+    32,
+    27
+   ]
+  },
+  "amort": {
+   "label": "Amortization of intangible assets",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    12,
+    11,
+    9,
+    10,
+    9
+   ]
+  },
+  "other_exp": {
+   "label": "Other expense",
+   "unit": "$m",
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104",
+   "values": [
+    133,
+    139,
+    138,
+    153,
+    136
+   ]
+  }
+ },
+ "annual": {
+  "fy25_rev": {
+   "label": "FY2025 total revenue",
+   "value": 20080,
+   "source": "10-K FY2025 XBRL, acc. 0001390777-26-000033 (filed 2026-02-25), tag Revenues"
+  },
+  "fy25_nii": {
+   "label": "FY2025 net interest income",
+   "value": 4944,
+   "source": "10-K FY2025 XBRL, acc. 0001390777-26-000033 (filed 2026-02-25), tag InterestIncomeExpenseNet"
+  },
+  "fy25_exp": {
+   "label": "FY2025 noninterest expense",
+   "value": 13054,
+   "source": "10-K FY2025 XBRL, acc. 0001390777-26-000033 (filed 2026-02-25), tag NoninterestExpense"
+  },
+  "nm25_rev": {
+   "label": "9M2025 total revenue",
+   "value": 14901,
+   "source": "8-K Ex 99.1 (earnings release), acc. 0001390777-26-000104, nine-months column"
+  },
+  "q3_nii_10q": {
+   "label": "3Q26 net interest income",
+   "value": 1423,
+   "source": "10-Q 3Q26 XBRL, acc. 0001390777-26-000120 (filed 2026-10-30)"
+  },
+  "q3_exp_10q": {
+   "label": "3Q26 noninterest expense",
+   "value": 3489,
+   "source": "10-Q 3Q26 XBRL, acc. 0001390777-26-000120 (filed 2026-10-30)"
+  },
+  "q3_nic_10q": {
+   "label": "3Q26 net income applicable to common",
+   "value": 1608,
+   "source": "10-Q 3Q26 XBRL, acc. 0001390777-26-000120 (filed 2026-10-30)"
+  },
+  "q3_eps_10q": {
+   "label": "3Q26 diluted EPS",
+   "value": 2.34,
+   "source": "10-Q 3Q26 XBRL, acc. 0001390777-26-000120 (filed 2026-10-30)"
+  }
+ },
+ "inputs": [
+  {
+   "key": "auca_g",
+   "label": "AUC/A growth per quarter",
+   "unit": "% q/q",
+   "fmt": "pct",
+   "values": [
+    0.015,
+    0.025,
+    -0.015
+   ],
+   "note": "Applied to consolidated and segment AUC/A. 3Q25-3Q26 averaged ~2.3% q/q (market-driven).",
+   "key_assumption": true
+  },
+  {
+   "key": "debt_g",
+   "label": "Debt serviced growth per quarter",
+   "unit": "% q/q",
+   "fmt": "pct",
+   "values": [
+    0.008,
+    0.012,
+    0.003
+   ],
+   "note": "3Q25-3Q26 averaged ~1.5% q/q.",
+   "key_assumption": false
+  },
+  {
+   "key": "accts_g",
+   "label": "Clearing account growth per quarter",
+   "unit": "% q/q",
+   "fmt": "pct",
+   "values": [
+    0.01,
+    0.015,
+    0.005
+   ],
+   "note": "3Q25-3Q26 averaged ~1.3% q/q.",
+   "key_assumption": false
+  },
+  {
+   "key": "payvol_g",
+   "label": "Payment volume growth per quarter",
+   "unit": "% q/q",
+   "fmt": "pct",
+   "values": [
+    0.005,
+    0.01,
+    -0.005
+   ],
+   "note": "Volumes flat over the last three quarters.",
+   "key_assumption": false
+  },
+  {
+   "key": "collat_g",
+   "label": "Collateral balance growth per quarter",
+   "unit": "% q/q",
+   "fmt": "pct",
+   "values": [
+    0.015,
+    0.025,
+    -0.01
+   ],
+   "note": "3Q25-3Q26 averaged ~3.3% q/q.",
+   "key_assumption": false
+  },
+  {
+   "key": "aum_g",
+   "label": "AUM growth per quarter",
+   "unit": "% q/q",
+   "fmt": "pct",
+   "values": [
+    0.005,
+    0.02,
+    -0.025
+   ],
+   "note": "AUM roughly flat over five quarters.",
+   "key_assumption": true
+  },
+  {
+   "key": "aiea_g",
+   "label": "Interest-earning assets growth per quarter",
+   "unit": "% q/q",
+   "fmt": "pct",
+   "values": [
+    0.005,
+    0.01,
+    -0.005
+   ],
+   "note": "Balance sheet flat for three quarters.",
+   "key_assumption": false
+  },
+  {
+   "key": "as_rate_chg",
+   "label": "Asset Servicing fee rate change vs 3Q26",
+   "unit": "%",
+   "fmt": "pct",
+   "values": [
+    0.0,
+    0.01,
+    -0.03
+   ],
+   "note": "Applied once to the 3Q26 implied bp rate; Bear reflects repricing pressure.",
+   "key_assumption": true
+  },
+  {
+   "key": "other_rate_chg",
+   "label": "Other fee-rate drivers change vs latest",
+   "unit": "%",
+   "fmt": "pct",
+   "values": [
+    0.0,
+    0.01,
+    -0.02
+   ],
+   "note": "Issuer Services, Pershing, Payments, Clearance & Collateral, IM fee rates.",
+   "key_assumption": false
+  },
+  {
+   "key": "fx_adj",
+   "label": "FX revenue vs trailing-4Q average",
+   "unit": "%",
+   "fmt": "pct",
+   "values": [
+    0.0,
+    0.1,
+    -0.15
+   ],
+   "note": "FX is volatility-driven; run-rate with a scenario shift.",
+   "key_assumption": false
+  },
+  {
+   "key": "nim",
+   "label": "Net interest margin",
+   "unit": "%",
+   "fmt": "pct2",
+   "values": [
+    0.0146,
+    0.015,
+    0.0136
+   ],
+   "note": "3Q26 1.43%, 2Q26 1.45%. Base calibrated so FY2026 NII grows ~15% (secondary-sourced guidance).",
+   "key_assumption": true
+  },
+  {
+   "key": "fte_g",
+   "label": "Headcount change per quarter",
+   "unit": "% q/q",
+   "fmt": "pct",
+   "values": [
+    -0.003,
+    -0.008,
+    0.0
+   ],
+   "note": "FTEs fell 5.3% from 3Q25 to 3Q26.",
+   "key_assumption": false
+  },
+  {
+   "key": "wage_g",
+   "label": "Cost per FTE growth per quarter",
+   "unit": "% q/q",
+   "fmt": "pct",
+   "values": [
+    0.01,
+    0.008,
+    0.015
+   ],
+   "note": "Merit, incentive and benefits inflation.",
+   "key_assumption": true
+  },
+  {
+   "key": "software_g",
+   "label": "Software & equipment growth per quarter",
+   "unit": "% q/q",
+   "fmt": "pct",
+   "values": [
+    0.02,
+    0.015,
+    0.03
+   ],
+   "note": "3Q25-3Q26 averaged ~2.3% q/q.",
+   "key_assumption": false
+  },
+  {
+   "key": "prof_g",
+   "label": "Professional services growth per quarter",
+   "unit": "% q/q",
+   "fmt": "pct",
+   "values": [
+    0.01,
+    0.0,
+    0.02
+   ],
+   "note": "Volatile line; 3Q25-3Q26 averaged ~4% q/q.",
+   "key_assumption": false
+  },
+  {
+   "key": "provision",
+   "label": "Provision for credit losses per quarter",
+   "unit": "$m",
+   "fmt": "m",
+   "values": [
+    10,
+    0,
+    60
+   ],
+   "note": "Last five quarters ranged from a $26m release to a $1m charge (derived).",
+   "key_assumption": false
+  },
+  {
+   "key": "tax_rate",
+   "label": "Effective tax rate",
+   "unit": "%",
+   "fmt": "pct",
+   "values": [
+    0.228,
+    0.225,
+    0.235
+   ],
+   "note": "3Q26 effective rate 22.8%.",
+   "key_assumption": false
+  },
+  {
+   "key": "share_g",
+   "label": "Diluted share count change per quarter",
+   "unit": "% q/q",
+   "fmt": "pct",
+   "values": [
+    -0.008,
+    -0.01,
+    -0.004
+   ],
+   "note": "Buybacks cut diluted shares ~0.9% per quarter over the last year.",
+   "key_assumption": false
+  }
+ ],
+ "guidance": [
+  {
+   "key": "g_rev_lo",
+   "label": "FY2026 revenue growth guidance, low",
+   "value": 0.12,
+   "note": "Ex-notable items. Secondary source."
+  },
+  {
+   "key": "g_rev_hi",
+   "label": "FY2026 revenue growth guidance, high",
+   "value": 0.13,
+   "note": "Ex-notable items. Secondary source."
+  },
+  {
+   "key": "g_nii",
+   "label": "FY2026 NII growth guidance (approx.)",
+   "value": 0.15,
+   "note": "Secondary source."
+  },
+  {
+   "key": "g_exp_lo",
+   "label": "FY2026 expense growth guidance, low",
+   "value": 0.07,
+   "note": "Ex-notable items. Secondary source."
+  },
+  {
+   "key": "g_exp_hi",
+   "label": "FY2026 expense growth guidance, high",
+   "value": 0.08,
+   "note": "Ex-notable items. Secondary source."
+  }
+ ],
+ "peers": [
+  {
+   "label": "BNY Asset Servicing / consolidated AUC/A",
+   "fee": 1264,
+   "auca": 63400,
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "caveat": "Your basis. Consolidated AUC/A includes Pershing, Wealth and Issuer assets that Asset Servicing fees do not earn on, so this understates the rate."
+  },
+  {
+   "label": "BNY Asset Servicing / Securities Services AUC/A",
+   "fee": 1264,
+   "auca": 45900,
+   "source": "8-K Ex 99.2 (financial supplement), acc. 0001390777-26-000104",
+   "caveat": "Closer match. Segment AUC/A is 'primarily Asset Servicing' and includes CIBC Mellon ($2.3tn), whose fees are not consolidated."
+  },
+  {
+   "label": "State Street servicing fees / total AUC/A",
+   "fee": 1492,
+   "auca": 59173,
+   "source": "STT 8-K acc. 0000093751-26-000592",
+   "caveat": "Servicing fees cover custody, accounting, admin and middle office. AUC/A includes some assets serviced under joint ventures."
+  },
+  {
+   "label": "Northern Trust Asset Servicing trust fees / AS AUC/A",
+   "fee": 761.5,
+   "auca": 18533.7,
+   "source": "NTRS 8-K acc. 0000073124-26-000063",
+   "caveat": "Includes investment management, securities lending and other fees earned inside Asset Servicing, so not like-for-like."
+  },
+  {
+   "label": "Northern Trust custody & fund admin only / AS AUC/A",
+   "fee": 511.7,
+   "auca": 18533.7,
+   "source": "NTRS 8-K acc. 0000073124-26-000063",
+   "caveat": "Closest NTRS match to a pure custody rate."
+  }
+ ],
+ "sources": [
+  {
+   "doc": "BNY 3Q26 earnings release (8-K Ex 99.1), filed 2026-10-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077726000104/",
+   "use": "Quarterly P&L, expense lines, AUC/A, AUM, NIM, FTEs"
+  },
+  {
+   "doc": "BNY 3Q26 financial supplement (8-K Ex 99.2), same filing",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077726000104/",
+   "use": "Segment fee lines, volume drivers, NCI, preferred dividends, share count"
+  },
+  {
+   "doc": "BNY 10-Q for 3Q26 (XBRL), filed 2026-10-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077726000120/",
+   "use": "Cross-check of 3Q26 NII, expense, net income to common and EPS"
+  },
+  {
+   "doc": "BNY 10-K for FY2025 (XBRL), filed 2026-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077726000033/",
+   "use": "FY2025 revenue, NII and expense"
+  },
+  {
+   "doc": "SEC XBRL company facts API for BNY (CIK 1390777)",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001390777.json",
+   "use": "Machine-readable values used for the tie-outs"
+  },
+  {
+   "doc": "State Street 3Q26 earnings release (8-K), filed 2026-10-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375126000592/a3q26earningspressrelease.htm",
+   "use": "Peer servicing fees and AUC/A"
+  },
+  {
+   "doc": "Northern Trust 3Q26 earnings release (8-K Ex 99.1), filed 2026-10-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/73124/000007312426000063/q32026earningsreleaseex991.htm",
+   "use": "Peer Asset Servicing fees and AUC/A"
+  },
+  {
+   "doc": "FY2026 guidance, secondary: Hudson Labs",
+   "url": "https://www.hudson-labs.com/research/bny-q3-2026-earnings-revenue-preview-guidance-key-metrics",
+   "use": "Guidance figures (NOT verified against BNY's own materials)"
+  },
+  {
+   "doc": "FY2026 guidance, secondary: Earnings Whispers",
+   "url": "https://www.earningswhispers.com/article/BNY/r110",
+   "use": "Guidance figures (NOT verified against BNY's own materials)"
+  },
+  {
+   "doc": "FY2026 guidance, secondary: Quartr event page",
+   "url": "https://quartr.com/events/the-bank-of-new-york-mellon-corporation-bny-q3-2026_3Y8nFxGs",
+   "use": "Earnings call reference"
+  }
+ ],
+ "layout": {
+  "revenue": [
+   {
+    "key": null,
+    "label": "Volume and rate drivers",
+    "unit": "",
+    "kind": "header",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "auca_consol",
+    "label": "AUC/A, consolidated (period-end)",
+    "unit": "$tn",
+    "kind": "stock",
+    "fmt": "tn",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "auca_seg",
+    "label": "AUC/A, Securities Services segment",
+    "unit": "$tn",
+    "kind": "stock",
+    "fmt": "tn",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "as_rate_consol",
+    "label": "Asset Servicing fee rate on consolidated AUC/A",
+    "unit": "bp ann.",
+    "kind": "none",
+    "fmt": "bp",
+    "note": "Your basis (~0.8bp).",
+    "bold": false
+   },
+   {
+    "key": "as_rate_seg",
+    "label": "Asset Servicing fee rate on segment AUC/A",
+    "unit": "bp ann.",
+    "kind": "none",
+    "fmt": "bp",
+    "note": "Better-matched denominator (~1.1bp).",
+    "bold": false
+   },
+   {
+    "key": "debt_serv",
+    "label": "Total debt serviced (period-end)",
+    "unit": "$tn",
+    "kind": "stock",
+    "fmt": "tn",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "is_rate",
+    "label": "Issuer Services fee rate on debt serviced",
+    "unit": "bp ann.",
+    "kind": "none",
+    "fmt": "bp",
+    "note": "Forecast uses the trailing-4Q rate: depositary receipt fees are seasonal.",
+    "bold": false
+   },
+   {
+    "key": "clear_accts",
+    "label": "Active clearing accounts",
+    "unit": "000s",
+    "kind": "stock",
+    "fmt": "k",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "ws_rate",
+    "label": "Pershing revenue per clearing account",
+    "unit": "$ ann.",
+    "kind": "none",
+    "fmt": "dollar",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "pay_vol",
+    "label": "Average daily USD payment volumes",
+    "unit": "#",
+    "kind": "avg",
+    "fmt": "k",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "pt_rate",
+    "label": "Payments & Trade fee per average daily payment",
+    "unit": "$ per qtr",
+    "kind": "none",
+    "fmt": "dollar",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "collat",
+    "label": "Average collateral balances",
+    "unit": "$bn",
+    "kind": "avg",
+    "fmt": "k",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "cc_rate",
+    "label": "Clearance & Collateral fee rate on collateral",
+    "unit": "bp ann.",
+    "kind": "none",
+    "fmt": "bp",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "aum",
+    "label": "Assets under management (period-end)",
+    "unit": "$bn",
+    "kind": "stock",
+    "fmt": "k",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "im_rate",
+    "label": "Investment management fee rate on AUM",
+    "unit": "bp ann.",
+    "kind": "none",
+    "fmt": "bp",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "aiea",
+    "label": "Average interest-earning assets",
+    "unit": "$m",
+    "kind": "avg",
+    "fmt": "k",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "nim",
+    "label": "Net interest margin",
+    "unit": "%",
+    "kind": "none",
+    "fmt": "pct2",
+    "note": "Reported NIM; historical NII is reported, not recomputed.",
+    "bold": false
+   },
+   {
+    "key": null,
+    "label": "Securities Services fees ($m)",
+    "unit": "",
+    "kind": "header",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "as_fee",
+    "label": "Asset Servicing",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "AUC/A x fee rate. Basis switch on Inputs.",
+    "bold": false
+   },
+   {
+    "key": "is_fee",
+    "label": "Issuer Services",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "ss_fx",
+    "label": "Foreign exchange revenue",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "ss_other",
+    "label": "Other fees",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "ss_total",
+    "label": "Securities Services fees",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": true
+   },
+   {
+    "key": null,
+    "label": "Market & Wealth Services fees ($m)",
+    "unit": "",
+    "kind": "header",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "ws_fee",
+    "label": "Pershing / Wealth Solutions",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "pt_fee",
+    "label": "Payments & Trade",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "cc_fee",
+    "label": "Clearance & Collateral Management",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "mws_fx",
+    "label": "Foreign exchange revenue",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "mws_other",
+    "label": "Other fees",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "mws_total",
+    "label": "Market & Wealth Services fees",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": true
+   },
+   {
+    "key": null,
+    "label": "Investment & Wealth Management fees ($m)",
+    "unit": "",
+    "kind": "header",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "im_fee",
+    "label": "Investment management fees",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "perf_fee",
+    "label": "Performance fees",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "dist_fee",
+    "label": "Distribution & servicing fees",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "iwm_other",
+    "label": "Other fees",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "iwm_total",
+    "label": "Investment & Wealth Management fees",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": true
+   },
+   {
+    "key": null,
+    "label": "Consolidated revenue ($m)",
+    "unit": "",
+    "kind": "header",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "other_seg_fee",
+    "label": "Other segment fees",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "fee_total",
+    "label": "Total fee revenue",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": true
+   },
+   {
+    "key": "inv_other",
+    "label": "Investment and other revenue",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "nii",
+    "label": "Net interest income",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "Average interest-earning assets x NIM / 4.",
+    "bold": false
+   },
+   {
+    "key": "total_rev",
+    "label": "Total revenue",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": true
+   }
+  ],
+  "expenses": [
+   {
+    "key": null,
+    "label": "Drivers",
+    "unit": "",
+    "kind": "header",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "fte",
+    "label": "Full-time employees (period-end)",
+    "unit": "#",
+    "kind": "stock",
+    "fmt": "k",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "cost_fte",
+    "label": "Staff cost per FTE",
+    "unit": "$000 per qtr",
+    "kind": "none",
+    "fmt": "dec1",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "subcust_pct",
+    "label": "Sub-custodian & clearing as % of Asset Servicing fees",
+    "unit": "%",
+    "kind": "none",
+    "fmt": "pct",
+    "note": "Forecast holds the trailing-4Q ratio.",
+    "bold": false
+   },
+   {
+    "key": "dist_pct",
+    "label": "Distribution expense as % of investment management fees",
+    "unit": "%",
+    "kind": "none",
+    "fmt": "pct",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": null,
+    "label": "Noninterest expense ($m)",
+    "unit": "",
+    "kind": "header",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "staff",
+    "label": "Staff",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "FTE x cost per FTE.",
+    "bold": false
+   },
+   {
+    "key": "software",
+    "label": "Software and equipment",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "prof",
+    "label": "Professional, legal and other purchased services",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "subcust",
+    "label": "Sub-custodian and clearing",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "occupancy",
+    "label": "Net occupancy",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "dist_exp",
+    "label": "Distribution and servicing",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "bizdev",
+    "label": "Business development",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "bank_assess",
+    "label": "Bank assessment charges",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "amort",
+    "label": "Amortization of intangible assets",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "other_exp",
+    "label": "Other",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "total_exp",
+    "label": "Total noninterest expense",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": true
+   },
+   {
+    "key": "exp_per_fte",
+    "label": "Expense per FTE (annualised)",
+    "unit": "$000",
+    "kind": "none",
+    "fmt": "k",
+    "note": "",
+    "bold": false
+   }
+  ],
+  "pnl": [
+   {
+    "key": null,
+    "label": "Income statement ($m)",
+    "unit": "",
+    "kind": "header",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "fee_rev",
+    "label": "Total fee revenue",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "inv_other",
+    "label": "Investment and other revenue",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "nii",
+    "label": "Net interest income",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "total_rev",
+    "label": "Total revenue",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": true
+   },
+   {
+    "key": "provision",
+    "label": "Provision for credit losses",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "Historical value derived: revenue - expense - pre-tax income.",
+    "bold": false
+   },
+   {
+    "key": "total_exp",
+    "label": "Total noninterest expense",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "pretax",
+    "label": "Income before income taxes",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": true
+   },
+   {
+    "key": "tax",
+    "label": "Provision for income taxes",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "ni",
+    "label": "Net income",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "nci",
+    "label": "Net (income) loss attributable to NCI",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "Consolidated fund noise; forecast nil.",
+    "bold": false
+   },
+   {
+    "key": "pref",
+    "label": "Preferred stock dividends",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "Lumpy by quarter; forecast at trailing-4Q average.",
+    "bold": false
+   },
+   {
+    "key": "ni_common",
+    "label": "Net income applicable to common shareholders",
+    "unit": "$m",
+    "kind": "flow",
+    "fmt": "m",
+    "note": "",
+    "bold": true
+   },
+   {
+    "key": "dil_shares",
+    "label": "Average diluted common shares",
+    "unit": "000s",
+    "kind": "avg",
+    "fmt": "k",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "eps",
+    "label": "Diluted EPS",
+    "unit": "$",
+    "kind": "ratio",
+    "fmt": "eps",
+    "note": "",
+    "bold": true
+   },
+   {
+    "key": null,
+    "label": "Ratios",
+    "unit": "",
+    "kind": "header",
+    "fmt": "m",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "tax_rate",
+    "label": "Effective tax rate",
+    "unit": "%",
+    "kind": "ratio",
+    "fmt": "pct",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "fee_mix",
+    "label": "Fee revenue share of total revenue",
+    "unit": "%",
+    "kind": "ratio",
+    "fmt": "pct",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "margin",
+    "label": "Pre-tax margin",
+    "unit": "%",
+    "kind": "ratio",
+    "fmt": "pct",
+    "note": "",
+    "bold": false
+   },
+   {
+    "key": "eff",
+    "label": "Efficiency ratio (expense / revenue)",
+    "unit": "%",
+    "kind": "ratio",
+    "fmt": "pct",
+    "note": "",
+    "bold": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'">
+  <meta name="description" content="Interactive driver-based revenue, expense and EPS model for BNY, built from SEC filings. Switch Base, Bull and Bear scenarios and edit the drivers.">
+  <title>BNY driver-based FP&amp;A model</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">FP&amp;A</span>
+      <div>
+        <h1>BNY driver-based FP&amp;A model</h1>
+        <p class="sub" id="source-line">Loading model…</p>
+      </div>
+    </div>
+    <a class="repo" href="https://github.com/Alpha-analyst/bny-fpa-model">Workbook, code and memo</a>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Pages">
+    <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+    <button role="tab" data-tab="model">Model &amp; drivers</button>
+    <button role="tab" data-tab="peers">Peer fee rates</button>
+    <button role="tab" data-tab="checks">Tie-out checks</button>
+    <button role="tab" data-tab="about">About &amp; method</button>
+  </nav>
+
+  <section class="filters controls" id="controls" aria-label="Scenario controls" hidden>
+    <div class="ctl">
+      <span class="ctl-label" id="lbl-scenario">Scenario</span>
+      <div class="seg" role="group" aria-labelledby="lbl-scenario" id="seg-scenario"></div>
+    </div>
+    <div class="ctl">
+      <span class="ctl-label" id="lbl-basis">Asset Servicing AUC/A basis</span>
+      <div class="seg" role="group" aria-labelledby="lbl-basis" id="seg-basis"></div>
+    </div>
+    <div class="ctl custom-state" id="custom-state" hidden>
+      <span class="badge flag" id="custom-count"></span>
+      <button class="ghost" id="reset-drivers">Reset drivers</button>
+    </div>
+  </section>
+
+  <main id="main">
+    <section id="status" class="status" role="status" aria-live="polite">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>Loading the model and SEC-sourced history…</p>
+    </section>
+    <section id="tab-overview" class="panel" hidden></section>
+    <section id="tab-model" class="panel" hidden></section>
+    <section id="tab-peers" class="panel" hidden></section>
+    <section id="tab-checks" class="panel" hidden></section>
+    <section id="tab-about" class="panel" hidden></section>
+  </main>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+
+  <footer>
+    Portfolio exercise built from public SEC filings. Not investment advice, and not affiliated
+    with BNY, State Street or Northern Trust. FY2026 guidance is secondary-sourced.
+  </footer>
+
+  <script src="js/charts.js"></script>
+  <script src="js/model.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
