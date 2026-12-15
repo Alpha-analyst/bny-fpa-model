@@ -6,7 +6,7 @@ This is a driver-based revenue and expense model for BNY (The Bank of New York M
 
 ## Interactive web app
 
-**Live:** https://alpha-analyst.github.io/bny-fpa-model/ *(goes live once GitHub Pages is enabled for this repo)*
+**Live:** [https://alpha-analyst.github.io/bny-fpa-model/](https://alpha-analyst.github.io/bny-fpa-model/)
 
 ![Web app: model and drivers](docs/web-app.png)
 
