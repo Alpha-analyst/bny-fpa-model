@@ -1,0 +1,20 @@
+[project]
+name = "bny-fpa-model"
+version = "0.1.0"
+description = "Driver-based FP&A model of BNY built from SEC filings"
+requires-python = ">=3.12"
+dependencies = ["openpyxl", "formulas", "reportlab", "markdown"]
+
+[tool.pytest.ini_options]
+pythonpath = ["scripts"]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+source = ["scripts"]
+omit = ["scripts/md_to_pdf.py"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

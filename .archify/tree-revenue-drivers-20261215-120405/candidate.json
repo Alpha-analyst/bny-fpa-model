@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "diagram_type": "tree",
+  "meta": {
+    "title": "BNY revenue driver tree",
+    "output": "docs/revenue-driver-tree.html",
+    "quality_profile": "showcase"
+  },
+  "nodes": [
+    { "id": "rev", "label": "Total revenue", "sublabel": "3Q26 $5,676m" },
+    { "id": "fees", "label": "Fee revenue", "parent": "rev", "sublabel": "$4,078m" },
+    { "id": "invother", "label": "Investment and other", "parent": "rev", "sublabel": "4Q run-rate" },
+    { "id": "nii", "label": "Net interest income", "parent": "rev", "sublabel": "Avg IEA x NIM / 4" },
+    { "id": "ss", "label": "Securities Services", "parent": "fees", "sublabel": "$1,962m" },
+    { "id": "mws", "label": "Market & Wealth Services", "parent": "fees", "sublabel": "$1,353m" },
+    { "id": "iwm", "label": "Investment & Wealth Mgmt", "parent": "fees", "sublabel": "$790m" },
+    { "id": "as", "label": "Asset Servicing", "parent": "ss", "sublabel": "AUC/A x 0.80bp (1.10bp seg.)" },
+    { "id": "is", "label": "Issuer Services", "parent": "ss", "sublabel": "Debt serviced x 1.01bp" },
+    { "id": "ssfx", "label": "FX and other", "parent": "ss", "sublabel": "4Q run-rate" },
+    { "id": "ws", "label": "Pershing", "parent": "mws", "sublabel": "Accounts x $251/yr" },
+    { "id": "pt", "label": "Payments & Trade", "parent": "mws", "sublabel": "Daily payments x fee" },
+    { "id": "cc", "label": "Clearance & Collateral", "parent": "mws", "sublabel": "Collateral x 2.25bp" },
+    { "id": "im", "label": "Investment management", "parent": "iwm", "sublabel": "AUM x 14.7bp" },
+    { "id": "iwmother", "label": "Performance, distribution, other", "parent": "iwm", "sublabel": "4Q run-rate" }
+  ]
+}
