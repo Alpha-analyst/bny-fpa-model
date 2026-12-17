@@ -1,5 +1,7 @@
 # BNY driver-based FP&A model
 
+> This project is **Episode 8: The oracle of guidance** of [Alpha Analyst](https://alpha-analyst.github.io/#ep-bny-fpa-model), my portfolio told as a manga.
+
 This is a driver-based revenue and expense model for BNY (The Bank of New York Mellon Corporation). It is built only from BNY's own SEC filings and forecasts 4Q26E to 4Q27E under Base, Bull and Bear scenarios. It includes an expense build and a custody fee-rate comparison with State Street and Northern Trust.
 
 > Portfolio exercise. Not investment advice, and not affiliated with BNY, State Street or Northern Trust.
