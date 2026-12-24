@@ -94,7 +94,7 @@ python -m venv .venv && .venv/bin/pip install openpyxl formulas reportlab markdo
 .venv/bin/python scripts/md_to_pdf.py memo/memo.md memo/memo.pdf
 ```
 
-openpyxl writes formulas without cached values, and the workbook is set to recalculate fully when opened. Excel and Numbers show values on open. Some file previewers, such as Quick Look, show empty cells.
+The committed workbook was recalculated and saved in LibreOffice, so file previewers show values. A fresh `build_model.py` run writes formulas without cached values; open and save it once before sharing.
 
 ## Sources
 
@@ -113,5 +113,5 @@ All historical figures come from public SEC filings. These are factual data, so 
 - **Verified:** each Q3 2026 figure you supplied matches BNY's filings: revenue $5,676m, fee revenue $4,078m, NII $1,423m, NIM 1.43%, AUC/A $63.4tn, AUM $2.2tn ($2,187bn). FY2025 revenue of $20,080m ties to the 10-K XBRL.
 - **Derived:** all bp fee rates, including the peer rates, and the historical provision for credit losses (revenue − expense − pre-tax income).
 - **Unverified:** the FY2026 guidance figures. They come from secondary write-ups ([Hudson Labs](https://www.hudson-labs.com/research/bny-q3-2026-earnings-revenue-preview-guidance-key-metrics), [Earnings Whispers](https://www.earningswhispers.com/article/BNY/r110)) and were not checked against BNY's call transcript or slides. Guidance excludes notable items, while the model is on a reported basis.
-- **Not tested:** the workbook has not yet been opened and recalculated in Excel or LibreOffice. The Python `formulas` engine was used instead.
+- **Recalculation:** checked in LibreOffice and with the Python `formulas` engine (993 formulas, no errors, checks read ALL PASS). It has not been opened in Microsoft Excel.
 - **Not yet available:** 4Q26 actuals, which BNY reports in January 2027.

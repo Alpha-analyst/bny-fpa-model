@@ -62,7 +62,7 @@ Your peer figures hold: State Street is about 1.0bp and Northern Trust Asset Ser
 ## Verification
 
 - **Ties to SEC filings:** every historical figure ties to BNY's 3Q26 8-K (Ex 99.1 and 99.2). The 3Q26 10-Q XBRL and FY2025 10-K XBRL were used as cross-checks. The workbook's Checks sheet runs 30 tie-outs, and all pass.
-- **Recalculation:** the formulas were recalculated with the Python `formulas` engine. It found 993 formulas and no errors. The file hasn't been opened in Excel or LibreOffice yet; it is set to recalculate fully on open.
+- **Recalculation:** the formulas were recalculated with the Python `formulas` engine. It found 993 formulas and no errors. It was also recalculated and saved in LibreOffice, with every check passing. It hasn't been opened in Microsoft Excel.
 - **Unverified:** the FY2026 guidance figures (secondary sources).
 - **Derived:** the fee rates, the peer rates and the historical provision for credit losses.
 - **Not yet available:** 4Q26 actuals, due in January 2027.
